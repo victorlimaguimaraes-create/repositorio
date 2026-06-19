@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio de Projetos</title>
+    <style>
+        /* Configurações Globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a; /* Fundo escuro moderno */
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Cabeçalho / Perfil */
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%);
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background: #3b82f6;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            border: 4px solid #1e293b;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #3b82f6; /* Azul destaque */
+        }
+
+        header p {
+            color: #94a3b8;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Seção Principal de Projetos */
+        main {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 40px 20px;
+            flex: 1;
+        }
+
+        .grid-projetos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        /* Cartão de Projeto */
+        .card {
+            background-color: #1e293b;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #334155;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(59, 130, 246, 0.1);
+            border-color: #3b82f6;
+        }
+
+        .card-conteudo {
+            padding: 25px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: #f1f5f9;
+        }
+
+        .card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 20px;
+            flex: 1;
+        }
+
+        /* Tags de Tecnologia usado no projeto */
+        .tags {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background-color: #0f172a;
+            color: #3b82f6;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        /* Botão do Link */
+        .btn-link {
+            display: inline-block;
+            text-align: center;
+            background-color: #3b82f6;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+
+        .btn-link:hover {
+            background-color: #2563eb;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #64748b;
+            border-top: 1px solid #1e293b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="profile-img">👨‍💻</div>
+        <h1>Meu Portfólio</h1>
+        <p>Desenvolvedor Web. Abaixo estão alguns dos principais sites e aplicações que criei e desenvolvi.</p>
+    </header>
+
+    <main>
+        <div class="grid-projetos">
+
+            <article class="card">
+                <div class="card-conteudo">
+                    <h3>Site Institucional</h3>
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                    </div>
+                    <p>Um site moderno criado para uma empresa fictícia de tecnologia, focado em design responsivo e performance.</p>
+                    <a href="https://seu-link-aqui.com" target="_blank" class="btn-link">Acessar Projeto →</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-conteudo">
+                    <h3>E-commerce de Roupas</h3>
+                    <div class="tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">API</span>
+                    </div>
+                    <p>Loja virtual completa com carrinho de compras funcional, integração de busca e sistema de filtragem de produtos.</p>
+                    <a href="https://seu-link-aqui.com" target="_blank" class="btn-link">Acessar Projeto →</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-conteudo">
+                    <h3>App de Clima</h3>
+                    <div class="tags">
+                        <span class="tag">Vue.js</span>
+                        <span class="tag">Tailwind</span>
+                    </div>
+                    <p>Aplicação web que consome dados de uma API de meteorologia para mostrar o clima atual de qualquer cidade do mundo.</p>
+                    <a href="https://seu-link-aqui.com" target="_blank" class="btn-link">Acessar Projeto →</a>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 - Desenvolvido por Mim. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
